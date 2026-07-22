@@ -61,6 +61,7 @@ init_db()
 # 세션 상태(Session State) 관리
 if "page" not in st.session_state:
     st.session_state.page = "list"
+    
 if "current_year" not in st.session_state:
     st.session_state.current_year = datetime.now().year
 if "current_month" not in st.session_state:
